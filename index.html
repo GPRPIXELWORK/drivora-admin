@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRIVORA | Admin Control Center</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loginView" class="login-screen">
+ <div class="login-card"><div class="brand-mark">D</div><div class="brand">DRIVORA <span>ADMIN</span></div>
+ <h1>Welcome back</h1><p>Sign in to your operations workspace.</p>
+ <form id="loginForm"><label>Email</label><input id="loginEmail" type="email" value="admin@drivora.example" required>
+ <label>Password</label><input id="loginPassword" type="password" value="demo12345" required>
+ <button class="primary full">Sign in</button></form><small>Demo access only · admin@drivora.example / demo12345</small></div>
+</div>
+<div id="app" class="app hidden">
+ <aside class="sidebar" id="sidebar">
+  <div class="side-brand"><div class="brand-mark">D</div><div class="brand">DRIVORA <span>ADMIN</span></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav">
+   <button data-page="dashboard" class="nav-item active">▦ <span>Dashboard</span></button>
+   <button data-page="fleet" class="nav-item">▣ <span>Fleet management</span></button>
+   <button data-page="bookings" class="nav-item">▤ <span>Bookings</span><i id="bookingBadge">3</i></button>
+   <button data-page="customers" class="nav-item">♙ <span>Customers</span></button>
+   <button data-page="drivers" class="nav-item">♧ <span>Drivers & staff</span></button>
+   <button data-page="marketplace" class="nav-item">◇ <span>Car marketplace</span></button>
+   <button data-page="payments" class="nav-item">＄ <span>Payments & invoices</span></button>
+   <div class="nav-label">MANAGEMENT</div>
+   <button data-page="reports" class="nav-item">▥ <span>Reports & analytics</span></button>
+   <button data-page="settings" class="nav-item">⚙ <span>Business settings</span></button>
+   <button data-page="account" class="nav-item">♙ <span>My account</span></button>
+  </nav>
+  <div class="side-bottom"><div class="online-dot"></div><span>Demo workspace</span><small>Frontend prototype</small></div>
+ </aside>
+ <main class="main">
+  <header class="topbar"><button id="menuBtn" class="icon-btn">☰</button><div class="crumb">Workspace <span>/</span> <b id="pageName">Dashboard</b></div>
+   <div class="top-actions"><button class="icon-btn" id="quickAdd" title="Add vehicle">＋</button><button class="icon-btn" title="Notifications" id="notifications">♧<em></em></button>
+    <div class="profile-menu"><button id="profileToggle" class="profile-chip"><div class="avatar">AD</div><span><b id="topName">Admin User</b><small>Super Admin</small></span>⌄</button>
+     <div id="profileDropdown" class="dropdown hidden"><button data-page="account">My profile</button><button data-page="settings">Settings</button><button id="logoutBtn">Log out</button></div>
+    </div>
+   </div>
+  </header>
+  <div class="content"><div id="pageContent"></div></div>
+  <footer>DRIVORA Admin · Prototype mode <span>© 2026 DRIVORA</span></footer>
+ </main>
+</div>
+<div id="modalRoot"></div><div id="toastRoot" class="toast-root"></div>
+<script src="js/app.js"></script>
+</body></html>
